@@ -1,0 +1,16 @@
+<app-header></app-header>
+
+<ion-content>
+  <div class="history-container">
+    <h1>Past Days</h1>
+
+    @for (log of history; track log) {
+      <ion-card>
+        <ion-card-content>
+          <ion-card-title>{{ log.date }}</ion-card-title>
+          <p class="subtitle">{{ log.CalorieCount }} calories</p>
+        </ion-card-content>
+      </ion-card>
+    } @empty {No Previous Logs}
+  </div>
+</ion-content>

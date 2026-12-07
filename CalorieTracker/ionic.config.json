@@ -1,0 +1,7 @@
+{
+  "name": "CalorieTracker",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

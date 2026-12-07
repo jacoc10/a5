@@ -1,0 +1,70 @@
+.record-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.date {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.progress-circle {
+  width: 75%;
+  max-width: 350px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(#ffda00 var(--progress, 0%), #555555 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle-center {
+  width: 85%;
+  height: 85%;
+  border-radius: 50%;
+  background: var(--ion-background-color);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle-center h1 {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+ion-button {
+  width: 75%;
+  height: 55px;
+  --background: #ffda00;
+  --color: black;
+}
+
+ion-modal.record-modal {
+  --width: 90%;
+  --max-width: 450px;
+  --height: 380px;
+  --max-height: 90%;
+  --border-radius: 15px;
+}
+
+.record-modal ion-input {
+  --border-color: #555555;
+  --highlight-color-focused: #ffda00;
+  --border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.record-modal ion-button {
+  width: 100%;
+  height: 45px;
+  margin: 8px 0;
+  --border-radius: 8px;
+}

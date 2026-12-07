@@ -1,0 +1,25 @@
+<app-header></app-header>
+
+<ion-content>
+  <div class="home-container">
+    <h1>Current Goal</h1>
+    <h2 class="goal">Calories: {{ foodservice.getGoal }}</h2>
+
+    <ion-button expand="block" id="open-goal">Change Goal</ion-button>
+  </div>
+</ion-content>
+
+<ion-modal class="goal-modal" #goalModal trigger="open-goal" (didDismiss)="resetInput()">
+  <ng-template>
+    <ion-header>
+      <ion-toolbar>
+        <ion-title>Change Goal</ion-title>
+      </ion-toolbar>
+    </ion-header>
+    <ion-content class="ion-padding">
+      <ion-input type="number" label="New Goal: " [(ngModel)]="newGoal"></ion-input>
+      <ion-button expand="block" (click)="confirm(goalModal)">Confirm</ion-button>
+      <ion-button expand="block" (click)="goalModal.dismiss()">Cancel</ion-button>
+    </ion-content>
+  </ng-template>
+</ion-modal>

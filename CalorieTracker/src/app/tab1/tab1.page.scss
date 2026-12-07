@@ -1,0 +1,49 @@
+.home-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.home-container h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.goal {
+  font-size: 36px;
+  font-weight: bold;
+  color: #ffda00;
+  text-align: center;
+  margin: 0;
+}
+
+.home-container > ion-button {
+  width: 75%;
+  max-width: 350px;
+  height: 55px;
+  --background: #ffda00;
+  border-radius: 8px;
+}
+
+ion-modal.goal-modal {
+  width: 90%;
+  max-width: 450px;
+  height: 300px;
+  max-height: 90%;
+  border-radius: 15px;
+}
+
+.goal-modal ion-toolbar {
+  color: #ffda00;
+}
+
+.goal-modal ion-input {
+  border-color: #555555;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
